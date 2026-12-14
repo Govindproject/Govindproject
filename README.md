@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090014,50:35106B,100:00D9FF&text=GOVIND%20KUMAR&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Code%20%E2%80%A2%20Build%20%E2%80%A2%20Deploy&descAlignY=58&descSize=16" width="100%" />
 
-<img src="./assets/developer-profile.jpg" width="280" alt="Govind Kumar Developer Profile" />
+<img src="./assets/MERN Stack Developer Workspace.png" width="280" alt="Govind Kumar Developer Profile" />
 
 <br/>
 
